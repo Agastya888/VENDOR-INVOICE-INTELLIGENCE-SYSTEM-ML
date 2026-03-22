@@ -4,18 +4,18 @@
 ---
 
 ## 📑 Table of Contents
-* [Overview](#-overview)
-* [Problem Statement](#-problem-statement)
-* [Dataset](#-dataset)
-* [Tools and Technologies](#-tools-and-technologies)
-* [Methods](#-methods)
-* [Key Insights](#-key-insights)
-* [Dashboard / Model Output](#-dashboard--model-output)
-* [Project Structure](#-project-structure)
-* [How to Run this Project?](#-how-to-run-this-project)
-* [Results & Conclusion](#-results--conclusion)
-* [Future Work](#-future-work)
-* [Author & Contact](#-author--contact)
+* [Overview](#overview)
+* [Problem Statement](#problem-statement)
+* [Dataset](#dataset)
+* [Tools and Technologies](#tools-and-technologies)
+* [Methods](#methods)
+* [Key Insights](#key-insights)
+* [Dashboard / Model Output](#dashboard--model-output)
+* [Project Structure](#project-structure)
+* [How to Run this Project?](#how-to-run-this-project)
+* [Results & Conclusion](#results--conclusion)
+* [Future Work](#future-work)
+* [Author & Contact](#author--contact)
 
 ---
 
@@ -140,7 +140,7 @@ streamlit run app.py
 
 ## 👨‍💻 Author & Contact
 
-**Agastya Gupta**
+**Agastya Gupta:**
 **Student at MIT-WPU**
 
 - 📧 Email: [agastya.aman@gmail.com](mailto:agastya.aman@gmail.com)  
