@@ -19,10 +19,10 @@
 
 ---
 
-## 🔍 Overview
+## Overview
 This project is an **end-to-end Machine Learning system** designed to improve invoice analysis by combining freight cost prediction and invoice risk detection into a single application with an interactive Streamlit dashboard.
 
-## ❗ Problem Statement
+## Problem Statement
 Businesses often face challenges such as:
 * **Inaccurate estimation** of freight costs before invoice arrival.
 * **Difficulty identifying** risky or inconsistent invoices.
@@ -30,14 +30,14 @@ Businesses often face challenges such as:
 
 This project aims to automate these tasks using machine learning models to provide data-driven insights.
 
-## 📁 Dataset
+## Dataset
 * **Source:** SQLite database (`inventory.db`)
 * **Contains:** Vendor invoice data and Purchase Order details.
 * **Key Fields:** * Quantity, Dollars, Freight
     * Invoice and Payment dates
     * Brand and item-level details
 
-## 🛠️ Tools and Technologies
+## Tools and Technologies
 * **Language:** Python
 * **Libraries:** Pandas, NumPy, Scikit-learn, Optuna (Hyperparameter Tuning)
 * **Database:** SQLite
@@ -45,7 +45,7 @@ This project aims to automate these tasks using machine learning models to provi
 
 ---
 
-## ⚙️ Methods
+## Methods
 
 ### 📈 Freight Cost Prediction
 * **Model Used:** Linear Regression
@@ -61,14 +61,14 @@ This project aims to automate these tasks using machine learning models to provi
 
 ---
 
-## 📊 Key Insights
+## Key Insights
 * **Freight Cost:** Shows a strong linear relationship with invoice quantity and total value.
 * **Risk Factors:** High receiving delays and mismatched invoice values are the strongest indicators of potential risk.
 * **Model Performance:** Random Forest significantly improved precision, reducing false positives in risk detection.
 
 ---
 
-## 🖼️ Dashboard / Model Output
+## Dashboard / Model Output
 
 ### 📈 Freight Prediction UI
 ![Freight Prediction UI](images/freight_pred_dashboard.png)
@@ -77,7 +77,7 @@ This project aims to automate these tasks using machine learning models to provi
 ![Invoice Risk Detection UI](images/risk_pred_dashboard.png)
 
 ---
-## 📂 Project Structure
+## Project Structure
 
 ```bash
 Invoice-Intelligence-System/
@@ -117,7 +117,7 @@ Invoice-Intelligence-System/
 │── README.md
 ```
 
-## ▶️ How to Run this Project?
+## How to Run this Project?
 
 ### 1️⃣ **Install dependencies**
 ```bash
@@ -128,7 +128,7 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
-## 📈 Results & Conclusion
+## Results & Conclusion
 
 - Linear Regression provided a simple and interpretable solution for freight prediction.
 - Random Forest achieved strong performance in detecting risky invoices.  
@@ -138,7 +138,7 @@ streamlit run app.py
 
 ---
 
-## 👨‍💻 Author & Contact
+## Author & Contact
 
 **Agastya Gupta:**
 **Student at MIT-WPU**
