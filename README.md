@@ -33,13 +33,13 @@ This project aims to automate these tasks using machine learning models to provi
 ## Dataset
 * **Source:** SQLite database (`inventory.db`)
 * **Contains:** Vendor invoice data and Purchase Order details.
-* **Key Fields:** * Quantity, Dollars, Freight
+* **Key Fields:**  Quantity, Dollars, Freight
     * Invoice and Payment dates
     * Brand and item-level details
 
 ## Tools and Technologies
 * **Language:** Python
-* **Libraries:** Pandas, NumPy, Scikit-learn, Optuna (Hyperparameter Tuning)
+* **Libraries:** Pandas, NumPy, Scikit-learn, Optuna (Hyperparameter Tuning), Seaborn.
 * **Database:** SQLite
 * **Deployment:** Streamlit (Web App UI)
 
@@ -54,7 +54,7 @@ This project aims to automate these tasks using machine learning models to provi
 
 ### 🚨 Invoice Risk Detection
 * **Model Used:** Random Forest Classifier
-* **Inputs:** * Invoice Quantity, Invoice Dollars, Freight
+* **Inputs:** Invoice Quantity, Invoice Dollars, Freight
     * Total Brands, Total Item Quantity, Total Item Dollars
     * Days PO to Invoice, Days to Pay
 * **Goal:** Classify invoices as **Risky (1)** or **Normal (0)**.
